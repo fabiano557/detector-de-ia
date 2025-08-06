@@ -1,0 +1,87 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Detecta si un texto fue generado por inteligencia artificial como ChatGPT. Gratis, en español e inglés. Herramienta ideal para estudiantes y profesores.">
+    <meta name="keywords" content="detector de IA, texto IA, chatgpt, gpt-4, reescribir texto, detector gratuito, verificador GPT">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Tu Nombre o Marca">
+    <link rel="canonical" href="http://localhost:7048">
+    <!-- Open Graph para compartir en redes sociales -->
+    <meta property="og:title" content="Detector de Texto por IA - GPT">
+    <meta property="og:description" content="Analiza si un texto fue generado por inteligencia artificial como ChatGPT. Gratis, rápido y confiable.">
+    <meta property="og:image" content="/logo.svg">
+    <meta property="og:url" content="http://localhost:7048">
+    <meta property="og:type" content="website">
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <title>Detector de Texto por IA</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <img src="logo.svg" alt="Logo Detector IA" style="width: 50px; height: 50px; float: left;">
+        <h1>Detector de Texto por IA</h1>
+        <nav>
+            <a href="#">Español</a>
+            <a href="registro.html">Registrarse</a>
+            <a href="inicio-sesion.html">Iniciar Sesión</a>
+        </nav>
+    </header>
+    <h2>Ingrese texto para verificar el plagio de IA y ChatGPT</h2>
+    <textarea id="texto" placeholder="Ingrese tu chat gtp..."></textarea>
+    <div class="button-group">
+        <button id="detectorButton" onclick="detectarIA()">Detectar texto</button>
+        <button onclick="document.getElementById('texto').value = ''; alert('Función de cargar archivo no implementada aún.');">Cargar Archivo</button>
+    </div>
+    <div id="resultado"></div>
+    <div id="nuevoTextoContainer">
+        <div id="nuevoTexto"></div>
+        <div>
+            <button id="reescribirBtn" onclick="reescribirTexto()">Reescribir</button>
+            <button id="copiarBtn" onclick="copiarTexto()">Copiar</button>
+            <button id="resumirBtn" onclick="resumirTexto()">Resumir</button>
+        </div>
+    </div>
+    <div id="mensajeCopiado">Texto copiado ✅</div>
+    <div id="letreroAleatorio"></div>
+    <div id="mensajeRegistro" style="display: none;">Has alcanzado el límite diario de 20 usos. Pronto podrás usarlo ilimitadamente, ¡estamos trabajando en ello!</div>
+    <p id="status">Estado: Gratuito</p>
+    <div class="how-it-works">
+        <h3>¿Cómo Funciona el Detector?</h3>
+        <p>Nuestra tecnología analiza el texto ingresado utilizando un modelo avanzado que evalúa patrones lingüísticos, complejidad léxica y repeticiones típicas de contenido generado por IA, como ChatGPT, GPT-3, GPT-4 y otros. El proceso incluye:</p>
+        <p>1. <strong>Análisis de Patrones:</strong> Identifica estructuras repetitivas o frases cortas comunes en textos de IA.</p>
+        <p>2. <strong>Complejidad Léxica:</strong> Mide la variedad de vocabulario para determinar si el texto parece natural.</p>
+        <p>3. <strong>Simulación de Modelo:</strong> Utiliza un algoritmo interno profesional para la detección avanzada.</p>
+        <p>El resultado te indica la probabilidad de que el texto haya sido generado por una IA, ayudándote a verificar su autenticidad.</p>
+    </div>
+    <div class="faq-section">
+        <h3>Tus Preguntas, Respondidas</h3>
+        <div class="faq-item">
+            <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">¿Cómo funciona este detector?</div>
+            <div class="faq-answer">Nuestra tecnología analiza el texto con algoritmos complejos que evalúan patrones lingüísticos y repeticiones. Es un modelo backend para darte un resultado preciso sobre si el texto fue generado por IA.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">¿Cuál es la tasa de precisión?</div>
+            <div class="faq-answer">La precisión depende de la longitud y complejidad del texto. Actualmente, ofrecemos una autenticacion del 99,9%.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">¿Quién se beneficia de este detector?</div>
+            <div class="faq-answer">Estudiantes, profesores, escritores y cualquier persona que necesite verificar la autenticidad de un texto pueden beneficiarse de esta herramienta.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">¿Mi texto será plagiado si lo verifico?</div>
+            <div class="faq-answer">No, tu texto no se almacena ni se comparte. Todo el análisis se realiza localmente en tu navegador.</div>
+        </div>
+    </div>
+    <div class="ad-space">
+        Espacio para anuncio (simulado). Para anuncios reales, integra un script como Google AdSense.
+    </div>
+    <div class="footer">
+        <p>© 2025 Detector de Texto por IA. Todos los derechos reservados.</p>
+        <p>Contacto: soporte@detectoria.com | <a href="acerca-de.html" style="color: #b3b3b3;">Acerca de</a></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

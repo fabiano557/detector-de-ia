@@ -1,0 +1,300 @@
+﻿* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background-color: #000000;
+    color: #ffffff;
+    line-height: 1.6;
+    background-image: url('https://www.transparenttextures.com/patterns/dark-mosaic.png');
+    background-repeat: repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+header {
+    padding: 20px 0;
+    text-align: center;
+    background-color: transparent;
+}
+
+    header h1 {
+        font-size: 28px;
+        font-weight: 600;
+        margin-bottom: 10px;
+    }
+
+    header nav {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        padding: 10px 0;
+    }
+
+        header nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 500;
+            padding: 8px 15px;
+            transition: background-color 0.3s;
+            background-color: #000000;
+            background-image: url('https://www.transparenttextures.com/patterns/dark-mosaic.png');
+            border: 2px solid #2c2c2c;
+            border-radius: 6px;
+        }
+
+            header nav a:hover {
+                border-color: #3c3c3c;
+            }
+
+h2 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+textarea {
+    width: 100%;
+    max-width: 900px;
+    height: 200px;
+    padding: 15px;
+    font-size: 16px;
+    border: 2px solid #2c2c2c;
+    border-radius: 6px;
+    resize: vertical;
+    background-color: #222222;
+    color: #ffffff;
+    font-family: inherit;
+    display: block;
+    margin: 0 auto 20px auto;
+}
+
+.button-group {
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+button {
+    background-color: #000000;
+    background-image: url('https://www.transparenttextures.com/patterns/dark-mosaic.png');
+    color: #ffffff;
+    border: 2px solid #2c2c2c;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: border-color 0.3s, transform 0.1s;
+}
+
+    button:hover {
+        border-color: #3c3c3c;
+        transform: translateY(-2px);
+    }
+
+#resultado, #nuevoTextoContainer, #mensajeCopiado, #letreroAleatorio, #mensajeRegistro {
+    margin-top: 20px;
+    width: 100%;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#nuevoTextoContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+#nuevoTexto {
+    flex: 1;
+    background: #222222;
+    padding: 15px;
+    border: 2px solid #2c2c2c;
+    border-radius: 6px;
+    white-space: pre-wrap;
+    text-align: left;
+    color: #ffffff;
+    margin-right: 10px;
+}
+
+#reescribirBtn, #copiarBtn, #resumirBtn {
+    display: none;
+    margin-top: 0;
+}
+
+#mensajeCopiado {
+    color: #b3b3b3;
+    font-weight: 600;
+    display: none;
+}
+
+#letreroAleatorio {
+    color: #b3b3b3;
+    font-weight: 600;
+}
+
+#mensajeRegistro {
+    color: #ff4444;
+    font-weight: 600;
+    text-align: center;
+    display: none;
+}
+
+.how-it-works, .faq-section, .ad-space {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    background-image: url('https://www.transparenttextures.com/patterns/dark-mosaic.png');
+    background-color: #000000;
+    border-radius: 6px;
+}
+
+    .how-it-works h3, .faq-section h3 {
+        font-size: 24px;
+        margin-bottom: 15px;
+        color: #fff;
+        text-align: center;
+    }
+
+    .how-it-works p, .faq-answer {
+        font-size: 16px;
+        color: #ffffff;
+        margin-bottom: 10px;
+    }
+
+.faq-question {
+    font-size: 16px;
+    padding: 10px;
+    background-color: #2c2c2c;
+    cursor: pointer;
+    border-radius: 4px;
+    user-select: none;
+}
+
+.faq-answer {
+    display: none;
+    padding: 10px;
+    background-color: #222222;
+    margin-top: 5px;
+    border-radius: 4px;
+    color: #ffffff;
+}
+
+.faq-item.active .faq-answer {
+    display: block;
+}
+
+.ad-space {
+    height: 200px;
+    text-align: center;
+    padding: 20px;
+    color: #b3b3b3;
+}
+
+.footer {
+    margin-top: 40px;
+    text-align: center;
+    padding: 20px;
+    background-color: #1a1a1a;
+    border-radius: 6px;
+}
+
+    .footer p {
+        font-size: 14px;
+        color: #b3b3b3;
+    }
+
+form {
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #1a1a1a;
+    border-radius: 6px;
+}
+
+label {
+    display: block;
+    margin: 10px 0 5px;
+    color: #ffffff;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 2px solid #2c2c2c;
+    border-radius: 6px;
+    background-color: #222222;
+    color: #ffffff;
+}
+
+button[type="submit"] {
+    background-color: #000000;
+    background-image: url('https://www.transparenttextures.com/patterns/dark-mosaic.png');
+    color: #ffffff;
+    border: 2px solid #2c2c2c;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: border-color 0.3s, transform 0.1s;
+}
+
+    button[type="submit"]:hover {
+        border-color: #3c3c3c;
+        transform: translateY(-2px);
+    }
+
+a {
+    display: block;
+    text-align: center;
+    color: #b3b3b3;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+    a:hover {
+        color: #ffffff;
+    }
+
+/* Sobrescribir reglas conflictivas */
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #000000;
+    background-image: url('https://www.transparenttextures.com/patterns/dark-mosaic.png');
+    color: #FFFFFF;
+    border: 2px solid #2c2c2c;
+    border-radius: 6px;
+    margin: 5px;
+    transition: border-color 0.3s, transform 0.1s;
+}
+
+    button:hover {
+        border-color: #3c3c3c;
+        transform: translateY(-2px);
+    }
+
+    button:disabled {
+        background-color: #333333;
+        cursor: not-allowed;
+    }
+
+/* Eliminar estilo específico de #premiumButton */
+#premiumButton {
+    background-color: #000000;
+    background-image: url('https://www.transparenttextures.com/patterns/dark-mosaic.png');
+    color: #FFFFFF;
+    border: 2px solid #2c2c2c;
+}
